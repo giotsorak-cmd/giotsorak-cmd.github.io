@@ -472,7 +472,7 @@ window.COMFY.rates = {
   ],
   gg: [],
   pilea: [
-    { from: '2027-01-01', to: '2027-01-31', minNights: 2, price: { 1: 90, 2: 90, 3: 90, 4: 90 } },
+    { from: '2027-01-01', to: '2027-01-31', minNights: 2, price: { 1: 90, 2: 90, 3: 90, 4: 90, 5: 100 } },
   ],
   'siatista-1': [ // Suite Apartment Siatista
     { from: '2027-01-01', to: '2027-01-31', minNights: 2, price: { 1: 70, 2: 70, 3: 80, 4: 90, 5: 100, 6: 110 } },
