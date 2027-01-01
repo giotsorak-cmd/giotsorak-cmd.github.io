@@ -137,6 +137,28 @@ window.COMFY = {
       // Πραγματικές κριτικές επισκεπτών, όπως γράφτηκαν (μόνο μικρό όνομα και χώρα)
       reviews: [
         {
+          name: 'Despina', source: 'airbnb', score: 5, scale: 5, date: '2026-12', lang: 'el',
+          text: 'Από τα πιο όμορφα και περιποιημένα διαμερίσματα που έχω μείνει! Ήταν πεντακάθαρο και άνετο. Και η ιδιοκτήτρια ήταν πολύ ευγενική και φιλική!',
+        },
+        {
+          name: 'Milen', source: 'airbnb', score: 5, scale: 5, date: '2026-11', lang: 'en',
+          text: 'The apartment is simply amazing. Has all amenities needed and much more. Extremely well kept. Beautiful balcony with partial sea view. The host is exceptional and very friendly. Best experience so far in Thessaloniki.',
+        },
+        {
+          name: 'Konstantinos', country: { el: 'Γαλλία', en: 'France', de: 'Frankreich', bg: 'Франция', sr: 'Francuska', ru: 'Франция' },
+          source: 'booking', score: 10, scale: 10, date: '2026-11-13', lang: 'fr',
+          title: 'Very nice appartement in the center of the city to enjoy thesaloniki',
+          text: 'Localisation, décoration, facile d’aller partout à pied ou en métro. Propre, lumineux, balcon, vu. Facile à trouver une place de parking.',
+        },
+        {
+          name: 'Serdar', source: 'airbnb', score: 5, scale: 5, date: '2026-11', lang: 'en',
+          text: 'My no:1 option to stay in the city. Very good house.',
+        },
+        {
+          name: 'Spyros', source: 'airbnb', score: 5, scale: 5, date: '2026-12', lang: 'el',
+          text: 'Ευχάριστη διαμονή, καθαρός χώρος, παρείχε όλες τις ανέσεις και με το παραπάνω, ήσυχο σημείο σχετικά κοντά στο κέντρο για όσους θέλουν να περπατήσουν 15-20 λεπτά. Η γειτονιά παρέχει τα πάντα. Κοντά στο παραλιακό μέτωπο, περίπου 10 λεπτά. Ο οικοδεσπότης επικοινωνιακός και πρόθυμος.',
+        },
+        {
           name: 'Sonja', source: 'google', score: 5, scale: 5, date: '2026-10-26', lang: 'en',
           text: 'Wonderful apartment, clean and comfortable, with 2 bedrooms, wide balcony with a panoramic sea view and kitchen fuuuly equiped. You may also find a parking in front of the building. Highly recommended!',
         },
@@ -193,8 +215,8 @@ window.COMFY = {
         },
       ],
       ratings: [
-        { source: 'booking', score: 10, scale: 10, count: 9, url: 'https://www.booking.com/Share-8QlRCF' },
-        { source: 'airbnb', score: 5, scale: 5, count: 11, url: 'https://www.airbnb.com/rooms/1747334720248612750' },
+        { source: 'booking', score: 10, scale: 10, count: 13, url: 'https://www.booking.com/Share-8QlRCF' },
+        { source: 'airbnb', score: 5, scale: 5, count: 15, url: 'https://www.airbnb.com/rooms/1747334720248612750' },
         { source: 'google', score: 5, scale: 5, count: 7, url: 'https://maps.app.goo.gl/ZD98PUCXYvaxP24p7' },
       ],
     },
@@ -234,6 +256,22 @@ window.COMFY = {
       mapsUrl: 'https://maps.app.goo.gl/EFf2A32rm94A1Ebb6',
       mapCenter: [40.6087597, 22.9533057],
       reviews: [
+        {
+          name: 'Χρήστος', source: 'airbnb', score: 5, scale: 5, date: '2026-11', lang: 'el',
+          text: 'Ένα τέλειο και πεντακάθαρο σπίτι με όλες τις παροχές που θα ήθελε κανείς. Είχε τα πάντα. Μεγάλο, άνετο και ζεστό. Η Ουρανία ήταν πολύ φιλική, είχαμε καλή συνεννόηση και μας διευκόλυνε σε ό,τι χρειαστήκαμε!',
+        },
+        {
+          name: 'Annet', source: 'airbnb', score: 5, scale: 5, date: '2026-11', lang: 'nl',
+          text: 'Het verblijf was uitstekend, mooie stad, mooi appartement, er is van alles aanwezig. Contact met host is ook heel fijn. Ourania stond ook direct klaar als er vragen waren. Je voelt je comfortabel en jezelf in het appartement. Dankjewel!',
+        },
+        {
+          name: 'Eleftherios', source: 'airbnb', score: 5, scale: 5, date: '2026-11', lang: 'el',
+          text: 'Όλα τέλεια, δεν έχουμε λόγια. Το σπίτι άριστο και η επικοινωνία εξαιρετική. Σίγουρα όταν ξαναέρθω με την οικογένειά μου θα επιλέξω πάλι το ίδιο.',
+        },
+        {
+          name: 'Jael', source: 'airbnb', score: 5, scale: 5, date: '2026-11', lang: 'en',
+          text: 'Amazing appartment!! The place was clean and very beautiful.',
+        },
         { name: 'Sladjana', country: { el: 'Βοσνία-Ερζεγοβίνη', en: 'Bosnia and Herzegovina', de: 'Bosnien und Herzegowina', bg: 'Босна и Херцеговина', sr: 'Bosna i Hercegovina', ru: 'Босния и Герцеговина' }, source: 'booking', lang: 'en',
           text: 'Absolutely perfect stay! G&G Apartment in Thessaloniki exceeded our expectations – clean, modern, comfortable, and fully equipped with everything you might need. The location is great, close to the city center and all amenities.' },
         { name: 'Goran', country: { el: 'Σερβία', en: 'Serbia', de: 'Serbien', bg: 'Сърбия', sr: 'Srbija', ru: 'Сербия' }, source: 'booking', lang: 'en',
@@ -251,7 +289,7 @@ window.COMFY = {
       ],
       ratings: [
         { source: 'booking', score: 9.6, scale: 10, count: 43, url: 'https://www.booking.com/Share-rirvXiH' },
-        { source: 'airbnb', score: 5, scale: 5, count: 16, url: 'https://www.airbnb.gr/rooms/1260155043819083529' },
+        { source: 'airbnb', score: 5, scale: 5, count: 19, url: 'https://www.airbnb.gr/rooms/1260155043819083529' },
         { source: 'google', score: 5, scale: 5, count: 3, url: 'https://maps.app.goo.gl/EFf2A32rm94A1Ebb6' },
       ],
     },
@@ -288,6 +326,17 @@ window.COMFY = {
       mapsUrl: 'https://maps.app.goo.gl/PsLtHK5NSG23bxjeA',
       mapCenter: [40.6007727, 22.9946931],
       reviews: [
+        {
+          name: 'Nadia', country: { el: 'Ελλάδα', en: 'Greece', de: 'Griechenland', bg: 'Гърция', sr: 'Grčka', ru: 'Греция' },
+          source: 'booking', score: 10, scale: 10, date: '2026-12-28', lang: 'el',
+          text: 'Ήταν όλα υπέροχα. Νιώσαμε σαν το σπίτι μας.. πολύ σημαντικό ότι είχε πάρκινγκ. Θα ξαναπάμε σίγουρα!',
+        },
+        {
+          name: 'Dimitrios', country: { el: 'Ελλάδα', en: 'Greece', de: 'Griechenland', bg: 'Гърция', sr: 'Grčka', ru: 'Греция' },
+          source: 'booking', score: 10, scale: 10, date: '2026-10-29', lang: 'el',
+          title: 'Η διαμονή μας ήταν πολύ καλή, ο οικοδεσπότης ευγενικός και πάντα στη διάθεσή μας.',
+          text: 'Το σπίτι ήταν άνετο κυρίως το σαλόνι και η κουζίνα. Ο εξοπλισμός ήταν υπερπλήρης. Το πάρκινγκ με εύκολη πρόσβαση και άνετο.',
+        },
         { name: 'Παναγιώτης', source: 'google', score: 5, scale: 5, lang: 'el',
           text: 'Καταπληκτικό διαμέρισμα! Πεντακάθαρο και πλήρως εξοπλισμένο, δεν του λείπει τίποτα! Τα παιδιά έχουν κάνει καταπληκτική δουλειά, έχουν προσέξει και την παραμικρή λεπτομέρεια. Ίσως το καλύτερο διαμέρισμα βραχείας μίσθωσης που έχω μείνει ποτέ! Θα είναι η πρώτη μου επιλογή όταν θα έρχομαι στη Θεσσαλονίκη.' },
         { name: 'Krotidas', country: { el: 'Γερμανία', en: 'Germany', de: 'Deutschland', bg: 'Германия', sr: 'Nemačka', ru: 'Германия' }, source: 'booking', lang: 'en',
@@ -304,9 +353,9 @@ window.COMFY = {
           text: 'Well equipped with nearly everything you need, place stayed cool despite extremely hot weather. Hosts provided an easy check in process and had good, responsive communication and messaged to see how we were getting on. Would happily stay again.' },
       ],
       ratings: [
-        { source: 'booking', score: 9.9, scale: 10, count: 67, url: 'https://www.booking.com/Share-XdaSOF' },
+        { source: 'booking', score: 9.9, scale: 10, count: 63, url: 'https://www.booking.com/Share-XdaSOF' },
         { source: 'airbnb', score: 5, scale: 5, count: 10, url: 'https://www.airbnb.gr/rooms/1251493509581383775' },
-        { source: 'google', score: 5, scale: 5, count: 18, url: 'https://maps.app.goo.gl/PsLtHK5NSG23bxjeA' },
+        { source: 'google', score: 5, scale: 5, count: 19, url: 'https://maps.app.goo.gl/PsLtHK5NSG23bxjeA' },
       ],
     },
     {
@@ -350,6 +399,22 @@ window.COMFY = {
         { city: { el: 'Καστοριά', en: 'Kastoria', de: 'Kastoria', bg: 'Костур (Кастория)', sr: 'Kastorija', ru: 'Кастория' }, meters: 49500, drive: 36 },
       ],
       reviews: [
+        {
+          name: 'Παππά', country: { el: 'Ελλάδα', en: 'Greece', de: 'Griechenland', bg: 'Гърция', sr: 'Grčka', ru: 'Греция' },
+          source: 'booking', score: 10, scale: 10, date: '2026-12-27', lang: 'el',
+          text: 'Πολύ καθαρό σπίτι και καλαίσθητο, άνετα διπλά κρεβάτια με εξαιρετικά στρώματα. Είχε συνέχεια θέρμανση και ζεστό νερό. Υπάρχει μηχανή εσπρέσο, τοστιέρα, βραστήρας. Σε κεντρικό σημείο. Βρίσκεις εύκολα πάρκινγκ.',
+        },
+        {
+          name: 'Eleni', country: { el: 'Γερμανία', en: 'Germany', de: 'Deutschland', bg: 'Германия', sr: 'Nemačka', ru: 'Германия' },
+          source: 'booking', score: 9, scale: 10, date: '2026-11-09', lang: 'de',
+          text: 'Wir hatten einen rundum gelungenen Aufenthalt! Die Unterkunft überzeugt vor allem durch ihre hervorragende Lage – alles war schnell und bequem erreichbar. Die Wohnung war sauber, gemütlich und gut ausgestattet. Wir haben uns vom ersten Moment an wohlgefühlt. Auch der Kontakt war freundlich und unkompliziert. Wir können diese Unterkunft uneingeschränkt weiterempfehlen und würden jederzeit gerne wiederkommen. Vielen Dank für den schönen Aufenthalt!',
+        },
+        {
+          name: 'Peter', country: { el: 'Αυστρία', en: 'Austria', de: 'Österreich', bg: 'Австрия', sr: 'Austrija', ru: 'Австрия' },
+          source: 'booking', score: 10, scale: 10, date: '2026-10-20', lang: 'de',
+          title: 'Motorradtour',
+          text: 'Schlüssel ist in einem Safe bei der Haustüre, wo man vom Gastgeber direkt nach der Buchung (Buchung war am selben Tag) den Code per WhatsApp bekommt...also SUPER Unkompliziert... Das Apartment selbst ist sehr zentral und wirklich schön. Wenn ich wieder in der Gegend bin komme ich sicher wieder.',
+        },
         { name: 'Dimitris', source: 'google', score: 5, scale: 5, lang: 'el',
           text: 'Άψογο κατάλυμα, τίμιες παροχές, υπέροχοι ιδιοκτήτες. Πεντακάθαρο και πανέμορφο.' },
         { name: 'Aneta', country: { el: 'Πολωνία', en: 'Poland', de: 'Polen', bg: 'Полша', sr: 'Poljska', ru: 'Польша' }, source: 'booking', lang: 'en',
@@ -370,7 +435,7 @@ window.COMFY = {
           text: 'Everything was beautiful. Beautiful and cozy apartment, plenty of space for a big family. Clean, warm, situated in an area with a lot of places where you can eat.' },
       ],
       ratings: [
-        { source: 'booking', score: 9.7, scale: 10, count: 45, url: 'https://www.booking.com/Share-3Y76pA' },
+        { source: 'booking', score: 9.7, scale: 10, count: 46, url: 'https://www.booking.com/Share-3Y76pA' },
         { source: 'airbnb', score: 4.97, scale: 5, count: 37, url: 'https://www.airbnb.gr/rooms/769218011856546126' },
         { source: 'google', score: 4.9, scale: 5, count: 9, url: 'https://maps.app.goo.gl/9EQoVmKcsPJFKXEv9' },
       ],
@@ -415,6 +480,17 @@ window.COMFY = {
         { city: { el: 'Καστοριά', en: 'Kastoria', de: 'Kastoria', bg: 'Костур (Кастория)', sr: 'Kastorija', ru: 'Кастория' }, meters: 49500, drive: 36 },
       ],
       reviews: [
+        {
+          name: 'Chrysanthos', country: { el: 'Ελλάδα', en: 'Greece', de: 'Griechenland', bg: 'Гърция', sr: 'Grčka', ru: 'Греция' },
+          source: 'booking', score: 10, scale: 10, date: '2026-11-01', lang: 'el',
+          title: 'Εξαιρετική διαμονή στη Σιάτιστα!',
+          text: 'Ήταν άριστα διαμορφωμένο για να υποδεχτεί την πολυμελή μας ομάδα (5 ενήλικες, 3 παιδιά), πολύ καθαρό, άριστα εξοπλισμένο, με άνετη στάθμευση, σε κεντρικό δρόμο της Σιάτιστας. Η διαδικασία άφιξης-αναχώρησης πολύ απλή! Η επικοινωνία με την Ουρανία εξαιρετική, άμεση και αποδοτική. Πρόκειται για άριστη οικοδέσποινα!',
+        },
+        {
+          name: 'Dobrin', country: { el: 'Ρουμανία', en: 'Romania', de: 'Rumänien', bg: 'Румъния', sr: 'Rumunija', ru: 'Румыния' },
+          source: 'booking', score: 10, scale: 10, date: '2026-10-07', lang: 'ro',
+          text: 'Locația are tot ce ai nevoie pentru un sejur plăcut.',
+        },
         { name: 'Chrysovelis', source: 'airbnb', date: '2025-12', lang: 'el',
           text: 'Πολύ καθαρό σπίτι, όπως ακριβώς φαίνεται στις φωτογραφίες. Μεγάλο σπίτι με 3 δωμάτια για 8 άτομα. Αρκετά μεγάλο μπάνιο. Θέρμανση όλη την ημέρα και πάντα ζεστό νερό. Συνεχής επικοινωνία της Ουρανίας και του Γιώργου για οποιοδήποτε θέμα. Μας άφησαν φαγώσιμα και 2 κρασιά για να απολαύσουμε. Πραγματικά από τις καλύτερες διαμονές που έχουμε βιώσει μέσω Airbnb.' },
         { name: 'Vicki', country: { el: 'Αυστραλία', en: 'Australia', de: 'Australien', bg: 'Австралия', sr: 'Australija', ru: 'Австралия' }, source: 'booking', lang: 'en',
@@ -433,7 +509,7 @@ window.COMFY = {
           text: 'Υπέροχο διαμέρισμα, με καλή τοποθεσία και εξοπλισμένο με όλα τα απαραίτητα για τη διαμονή. Μας άρεσαν όλα. Η οικοδέσποινα είναι φιλική και πάντα διαθέσιμη. Σίγουρα θα επιστρέψουμε αν έχουμε την ευκαιρία.' },
       ],
       ratings: [
-        { source: 'booking', score: 9.8, scale: 10, count: 57, url: 'https://www.booking.com/Share-Kdcena' },
+        { source: 'booking', score: 9.8, scale: 10, count: 58, url: 'https://www.booking.com/Share-Kdcena' },
         { source: 'airbnb', score: 4.96, scale: 5, count: 27, url: 'https://www.airbnb.gr/rooms/628059743946227371' },
         { source: 'google', score: 4.9, scale: 5, count: 47, url: 'https://maps.app.goo.gl/rFHc8WcvikyuNe837' },
       ],
